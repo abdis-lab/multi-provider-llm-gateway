@@ -1,0 +1,6 @@
+services:
+  gateway:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file: .env   # keys stay out of the image
